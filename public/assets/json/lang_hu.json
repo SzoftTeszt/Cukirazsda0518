@@ -1,0 +1,9 @@
+  {
+    "menuItems":[
+    {"text":"Torták", "link":"tortak"},
+    {"text":"Sütemények", "link":"sutik"},
+    {"text":"Italok", "link":"italok"},
+    {"text":"Kapcsolat", "link":"kapcsolat"}
+  ],
+  "title":"Cukrázsda"
+}

@@ -1,0 +1,9 @@
+{
+  "menuItems": [
+    { "text": "Cakes", "link": "tortak" },
+    { "text": "Pastries", "link": "sutik" },
+    { "text": "Drinks", "link": "italok" },
+    { "text": "Contact", "link": "kapcsolat" }
+  ],
+  "title":"Best Sugar Company"
+}
